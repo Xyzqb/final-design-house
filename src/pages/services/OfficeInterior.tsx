@@ -1,0 +1,3 @@
+import ServicePage from "@/components/ServicePage";
+const OfficeInterior = () => (<ServicePage title="Office Interior" subtitle="Office Services" description="Complete office interior solutions that balance aesthetics with functionality. Create workspaces that inspire productivity and reflect your corporate culture." features={["Space planning", "Ergonomic design", "Lighting solutions", "Acoustic treatment", "Brand integration"]} image="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200" relatedServices={[{ title: "Modular Workstation", href: "/services/modular-workstation" }, { title: "MD Cabin", href: "/services/md-cabin" }]} />);
+export default OfficeInterior;
